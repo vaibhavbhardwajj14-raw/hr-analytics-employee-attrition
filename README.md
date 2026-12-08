@@ -4,7 +4,8 @@
 An Excel-based HR Analytics project designed to analyze workforce data, employee attrition, salary distribution, overtime patterns and employee performance.
 
 ## Dashboard Preview
-<img width="570" height="752" alt="HR_Dashboard_Preview" src="https://github.com/user-attachments/assets/afac3f0a-3a2b-4be5-af81-02cf84f27481" />
+
+![HR Analytics Dashboard](HR_Analytics_Dashboard_Final.png)
 
 
 ## Key Performance Indicators
